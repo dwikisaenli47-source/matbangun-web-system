@@ -1,0 +1,6 @@
+{
+  "name": "MatBangun",
+  "description": "Aplikasi pendataan material konstruksi rumah: pencatatan pembelian material (nama, merk, harga, jumlah, peruntukan) dan pengajuan kebutuhan harian tukang/mandor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
